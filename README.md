@@ -28,12 +28,6 @@ The copy follows Ahpra's *Guidelines for advertising a regulated health service*
 
 Other Australian conventions on the site: the emergency (000) notice, after-hours numbers (13 HEALTH for Queensland), a general-information disclaimer, a Privacy Act / APP privacy statement, and an Acknowledgement of Country.
 
-## To confirm before launch
-
-- [ ] Ahpra registration number (optional, but commonly shown in the footer)
-- [ ] Days and hours Dr Adriana consults at Richlands General Practice
-- [ ] Dr Adriana has approved all copy
-
 ## Colours
 
 The site uses the Eucalypt & Clay palette. All colours are CSS variables in `:root`

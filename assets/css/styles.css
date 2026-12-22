@@ -150,6 +150,7 @@ p { margin: 0 0 1em; }
   padding: clamp(3rem, 7vw, 6rem) 0;
 }
 .hero-inner { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.hero-name { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; line-height: 1.3; color: var(--heading); margin-bottom: 0.5rem; }
 .lede { font-size: 1.25rem; color: var(--ink-soft); max-width: 36em; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.8rem 0 2.2rem; }
 .hero-facts {
@@ -183,6 +184,17 @@ p { margin: 0 0 1em; }
 
 .prose { max-width: 38em; }
 
+/* What to expect */
+.expect { background: var(--surface); }
+.expect-grid {
+  list-style: none; margin: 2.2rem 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 3rem);
+}
+.expect-grid li { border-top: 2px solid var(--accent); padding-top: 1.2rem; }
+.expect-grid h3 { margin-bottom: 0.4em; }
+.expect-grid p { margin: 0; color: var(--ink-soft); }
+@media (max-width: 860px) { .expect-grid { grid-template-columns: 1fr; } }
+
 /* Areas of interest */
 .care { background: var(--primary-tint); }
 .interest-list {
@@ -190,12 +202,13 @@ p { margin: 0 0 1em; }
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem;
 }
 .interest-list li {
-  position: relative; padding: 0.85rem 0 0.85rem 1.6rem; line-height: 1.35;
+  position: relative; padding: 1.2rem 0 1.3rem 1.6rem;
   border-bottom: 1px solid color-mix(in srgb, var(--primary) 15%, transparent);
-  font-family: var(--serif); font-size: 1.25rem; color: var(--heading); font-variation-settings: "opsz" 24;
 }
+.interest-list h3 { margin-bottom: 0.3em; }
+.interest-list p { margin: 0; color: var(--ink-soft); }
 .interest-list li::before {
-  content: ""; position: absolute; left: 0; top: 1.45rem;
+  content: ""; position: absolute; left: 0; top: 1.75rem;
   width: 8px; height: 8px; border-radius: 50%; background: var(--accent);
 }
 @media (max-width: 640px) { .interest-list { grid-template-columns: 1fr; } }

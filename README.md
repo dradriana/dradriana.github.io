@@ -2,7 +2,7 @@
 
 Personal website for Dr Sitha Adriana, MD, FRACGP, Specialist General Practitioner, Brisbane.
 
-Live at <https://dradriana.github.io/> (GitHub Pages, deployed from `main`).
+Live at <https://dradriana.com.au/> (GitHub Pages, deployed from `main`).
 
 ## Structure
 

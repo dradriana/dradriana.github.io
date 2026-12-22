@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dradriana.github.io/sitemap.xml
+Sitemap: https://dradriana.com.au/sitemap.xml
